@@ -8,7 +8,7 @@ __pycache__/
 *.pyc
 
 # AI/ML model files
-*.pt
+
 *.pth
 *.onnx
 
