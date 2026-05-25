@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# AI/ML model files
+*.pt
+*.pth
+*.onnx
+
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# Dataset folders
+datasets/
+data/
+
+# OS files
+Thumbs.db
+.DS_Store
